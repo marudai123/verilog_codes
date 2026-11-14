@@ -17,10 +17,8 @@ Implementation of combinational logic circuits using Verilog HDL.
 
 [Explore Combinational Circuits](../../tree/Combinational_Circuits)
 
-## 🛠 Tools Used
-- Verilog HDL
+## 🛠 Tool Used
 - Xilinx Vivado
-- ModelSim
 
 ## Author
 Marudai M
