@@ -1,2 +1,18 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Verilog HDL files
+*.v   text eol=lf linguist-language=Verilog
+*.vh  text eol=lf linguist-language=Verilog
+
+# SystemVerilog files
+*.sv  text eol=lf linguist-language=SystemVerilog
+*.svh text eol=lf linguist-language=SystemVerilog
+
+# Documentation
+*.md text eol=lf
+
+# Configuration files
+*.tcl text eol=lf
+*.xdc text eol=lf
+
